@@ -61,6 +61,9 @@ Phone accelerometer (Termux) ─────► pythonid/sensor  ──► phone
 
 ## Setup (one time)
 
+After cloning, run `sh ci/install-hooks.sh` once, so the identity check runs
+before every commit.
+
 ### Laptop
 
 1. Install the Python packages:
